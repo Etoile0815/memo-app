@@ -1,0 +1,29 @@
+html, body {
+  margin: 0;
+  height: 100%;
+}
+
+#board {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.memo-input,
+.memo-text {
+  position: absolute;
+  margin: 0;
+  padding: 0;
+  font-family: inherit;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.memo-input {
+  border: none;
+  outline: 1px dashed #888;
+  background: transparent;
+}
+.memo-text {
+  white-space: pre;
+}
